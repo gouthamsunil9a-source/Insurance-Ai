@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="28" y1="18" x2="674" y2="417" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF1E6"/><stop offset="1" stop-color="#F0EAFE"/>
+    </linearGradient>
+    <linearGradient id="bike" x1="235" y1="180" x2="465" y2="321" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF9C65"/><stop offset="1" stop-color="#E85562"/>
+    </linearGradient>
+    <linearGradient id="helmet" x1="414" y1="77" x2="540" y2="187" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8057E8"/><stop offset="1" stop-color="#315CDE"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="430" rx="34" fill="url(#bg)"/>
+  <circle cx="111" cy="86" r="39" fill="#FFD47A" fill-opacity=".8"/>
+  <path d="M0 298c103-48 193-49 270-3 83 49 176 54 279 8 60-27 117-30 171-9v136H0V298Z" fill="#E1F0E9"/>
+  <path d="M67 350h580" stroke="#B5D9CB" stroke-width="9" stroke-linecap="round"/>
+  <path d="M286 192c-13 0-24 11-24 24v10l-39 49h108l32-44-19-28c-13-18-30-11-44-11h-14Z" fill="url(#bike)"/>
+  <path d="m338 244 55 5 33-34 25 8-31 52-84-5" stroke="#263252" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m259 255 40 14 42 43M351 253l-14 57" stroke="#263252" stroke-width="10" stroke-linecap="round"/>
+  <path d="m279 209-23-23h-35" stroke="#263252" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m423 213 27-40 42-7" stroke="#263252" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="252" cy="316" r="47" fill="#263252"/><circle cx="252" cy="316" r="27" fill="#E8EDFC"/>
+  <circle cx="252" cy="316" r="11" fill="#A4B3D5"/>
+  <circle cx="437" cy="316" r="47" fill="#263252"/><circle cx="437" cy="316" r="27" fill="#E8EDFC"/>
+  <circle cx="437" cy="316" r="11" fill="#A4B3D5"/>
+  <path d="m311 189 42-58c12-16 30-24 50-23 29 1 53 19 63 45l8 24-34 4-9-18-48 41-42-5-30-10Z" fill="#4166D9"/>
+  <path d="M402 105c16-34 51-53 88-45 33 7 55 36 53 69l-4 17-55-1-38-16-44-24Z" fill="url(#helmet)"/>
+  <path d="m482 146 55 2c-2 15-13 26-28 28l-31 3" fill="#222D4B"/>
+  <path d="m465 116 38 27" stroke="#A8D9FF" stroke-width="7" stroke-linecap="round"/>
+  <path d="M508 260c31-21 61-27 91-20" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-opacity=".78"/>
+  <path d="M527 284c17-11 34-15 51-11" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-opacity=".57"/>
+  <circle cx="616" cy="102" r="8" fill="#28C7D9"/><circle cx="161" cy="203" r="7" fill="#8057E8"/>
+</svg>

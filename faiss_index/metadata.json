@@ -1,0 +1,212 @@
+[
+  {
+    "text": "INSURANCE CHATBOT KNOWLEDGE \nBASE\nIndia – 30-Page Training Dataset\nVersion: 1.0\nDate: 17 December 2026\nPurpose: AI chatbot development, customer support, FAQs and Retrieval-Augmented Generation \n(RAG).\nPAGE 1 – INTRODUCTION TO \nINSURANCE\n1.1 What is insurance?\nInsurance is a financial arrangement in which an insurer provides specified financial protection \nagainst defined risks in exchange for a premium.\n1.2 Main insurance categories\n1. Life insurance – Financial protection against the death of the insured.\n2. Car insurance – Coverage for private cars against specified risks.\n3. Motor insurance – Coverage for cars, motorcycles, scooters and commercial vehicles.\n4. Health insurance – Financial protection against eligible medical expenses.\n5. Travel insurance – Protection against specified risks during domestic or international travel.\n1.3 Important insurance terminology\n• Insurer: Insurance company providing coverage.\n• Policyholder: Person who owns the insurance policy.\n• Insured: Person or property covered.\n• Premium: Amount paid for insurance.\n• Sum insured: Maximum coverage amount for applicable benefits.\n• Nominee: Person nominated to receive applicable policy proceeds.\n• Claim",
+    "source": "insurance.pdf",
+    "page": 1
+  },
+  {
+    "text": "on or property covered.\n• Premium: Amount paid for insurance.\n• Sum insured: Maximum coverage amount for applicable benefits.\n• Nominee: Person nominated to receive applicable policy proceeds.\n• Claim: Request for an insurance benefit.\n• Exclusion: Situation or expense not covered.\n• Deductible: Amount payable by the insured before applicable coverage responds.\n• Policy period: Duration of insurance coverage.\nChatbot training intent\ngeneral_insurance_information\nSample question: What is insurance?",
+    "source": "insurance.pdf",
+    "page": 1
+  },
+  {
+    "text": "Expected answer: Insurance provides financial protection against specified risks. You pay a \npremium to an insurance company, which provides benefits according to the policy terms and \nconditions.\nPAGE 2 – LIFE INSURANCE BASICS\n2.1 What is life insurance?\nLife insurance provides financial benefits to designated beneficiaries or eligible claimants upon the \ndeath of the insured person, subject to policy conditions.\n2.2 Types of life insurance\n• Term life insurance: Provides life protection for a defined period.\n• Whole life insurance: Provides coverage designed to extend over the insured's lifetime, \nsubject to policy terms.\n• Endowment insurance: Combines insurance protection with a savings or maturity benefit.\n• Money-back insurance: Provides scheduled survival benefits under specified conditions.\n• ULIP: Combines life insurance with market-linked investment funds.\n• Child insurance plans: Designed to provide financial benefits for a child's future needs.\n2.3 Important terms\n• Life assured\n• Death benefit\n• Maturity benefit\n• Policy term\n• Premium payment term\n• Rider\n• Nominee\n• Surrender value\nFAQ\nQ: Why do people purchase life insurance?\nA: To provide financial support to depen",
+    "source": "insurance.pdf",
+    "page": 2
+  },
+  {
+    "text": "sured\n• Death benefit\n• Maturity benefit\n• Policy term\n• Premium payment term\n• Rider\n• Nominee\n• Surrender value\nFAQ\nQ: Why do people purchase life insurance?\nA: To provide financial support to dependants and help protect their financial future.\nQ: Can I purchase life insurance online?\nA: Yes. Many Indian insurers offer online applications, subject to eligibility and underwriting.\nIntent: life_insurance_information",
+    "source": "insurance.pdf",
+    "page": 2
+  },
+  {
+    "text": "PAGE 3 – TERM LIFE INSURANCE\n3.1 Definition\nTerm insurance provides life coverage for a selected period. If the insured dies during the covered \nperiod, the applicable death benefit is payable according to the contract.\n3.2 Features\n• Fixed policy duration.\n• Selected life cover.\n• Regular premium payment options.\n• Optional riders, subject to availability.\n• Nominee designation.\n• Medical and financial underwriting where applicable.\n3.3 Example\nA customer purchases a term insurance policy with a sum assured of 50 lakh for 30 years.₹\nIf the insured dies during the policy term and the claim is admissible, the beneficiary receives the \napplicable death benefit.\nThis example is illustrative and not a quotation.\n3.4 Common exclusions and limitations\nDepending on the policy:\n• Incorrect or incomplete disclosures.\n• Fraud or material misrepresentation.\n• Specific exclusions stated in the contract.\n• Suicide-related provisions during the applicable initial period.\nThe chatbot must never assume that every policy has identical exclusions.\nFAQ\nQ: Does term insurance provide maturity benefits?\nA: Standard term insurance generally does not provide a maturity benefit. Some return-of-premium \nva",
+    "source": "insurance.pdf",
+    "page": 3
+  },
+  {
+    "text": "e that every policy has identical exclusions.\nFAQ\nQ: Does term insurance provide maturity benefits?\nA: Standard term insurance generally does not provide a maturity benefit. Some return-of-premium \nvariants may provide a specified benefit if the policy conditions are satisfied.\nIntent: term_insurance_details",
+    "source": "insurance.pdf",
+    "page": 3
+  },
+  {
+    "text": "PAGE 4 – LIFE INSURANCE PREMIUMS \nAND POLICY MANAGEMENT\n4.1 Factors affecting premiums\n• Age of the applicant.\n• Health and medical history.\n• Smoking and tobacco consumption.\n• Occupation.\n• Coverage amount.\n• Policy duration.\n• Premium payment duration.\n• Selected riders.\n• Underwriting assessment.\n4.2 Premium payment methods\n• Monthly.\n• Quarterly.\n• Half-yearly.\n• Annually.\n• Single premium, where offered.\n4.3 Policy management\nCustomers may request:\n• Premium payment information.\n• Policy renewal information.\n• Nominee updates.\n• Address changes.\n• Contact information updates.\n• Policy statements.\n• Duplicate policy documents.\n• Surrender value information.\nFAQ\nQ: What happens if I miss a premium payment?\nA: Your policy may enter a grace period or lapse-related status depending on its terms. Some \npolicies may offer revival options. Contact the insurer promptly.\nQ: Can I change my nominee?\nA: Nominee changes are generally permitted through the insurer's prescribed process, subject to \napplicable law and policy requirements.\nIntent: life_policy_management",
+    "source": "insurance.pdf",
+    "page": 4
+  },
+  {
+    "text": "PAGE 5 – LIFE INSURANCE CLAIMS\n5.1 Death claim process\n1. Inform the insurance company.\n2. Obtain the claim notification or claim form.\n3. Submit the policy information.\n4. Provide the death certificate.\n5. Submit claimant identity and relationship documents.\n6. Provide medical or other supporting records when requested under the policy.\n7. Complete any additional verification.\n8. Track the claim decision.\n5.2 Common documents\n• Original or electronic policy details.\n• Death certificate.\n• Claimant identity proof.\n• Bank account information.\n• Medical records, where applicable.\n• Hospital records, where applicable.\n• Police or post-mortem documents where relevant.\n5.3 Common claim rejection or investigation reasons\n• Material non-disclosure.\n• Fraudulent documentation.\n• Incorrect information.\n• Policy not in force.\n• Event outside the insured contractual coverage.\nSample chatbot conversation\nCustomer: My father had a life insurance policy. How can I claim it?\nBot: I am sorry for your loss. You can notify the insurance company and request its death-claim \nprocess. Please keep the policy number, death certificate and claimant identity documents ready. \nThe insurer will provide the a",
+    "source": "insurance.pdf",
+    "page": 5
+  },
+  {
+    "text": "loss. You can notify the insurance company and request its death-claim \nprocess. Please keep the policy number, death certificate and claimant identity documents ready. \nThe insurer will provide the applicable documentation requirements.\nIntent: life_insurance_claim\nPAGE 6 – LIFE INSURANCE FAQ AND \nINTENTS\nFrequently asked questions\nQ1: What is a nominee?",
+    "source": "insurance.pdf",
+    "page": 5
+  },
+  {
+    "text": "A: A nominee is a person designated in the policy to receive policy proceeds, subject to applicable \nlaw and policy conditions.\nQ2: What is a policy rider?\nA: A rider is an additional benefit attached to an insurance policy for extra protection.\nQ3: What is a maturity benefit?\nA: It is an amount payable when a policy reaches its maturity date, if the contract provides for it.\nQ4: Can I surrender my life insurance policy?\nA: Some policies allow surrender after satisfying specified conditions. The amount payable depends\non the policy.\nQ5: What is policy revival?\nA: Revival is the process of restoring an eligible lapsed policy by meeting the insurer's conditions.\nChatbot intents\n• life_insurance_faq\n• life_insurance_premium\n• life_insurance_renewal\n• life_insurance_nominee\n• life_insurance_maturity\n• life_insurance_surrender\n• life_insurance_rider\n• life_insurance_claim_status\nPAGE 7 – CAR INSURANCE BASICS\n7.1 What is car insurance?\nCar insurance protects vehicle owners against specified financial losses resulting from accidents, \ntheft, natural disasters and third-party liabilities, depending on the selected coverage.\n7.2 Types of car insurance\nThird-party insurance\nCovers eligible l",
+    "source": "insurance.pdf",
+    "page": 6
+  },
+  {
+    "text": "financial losses resulting from accidents, \ntheft, natural disasters and third-party liabilities, depending on the selected coverage.\n7.2 Types of car insurance\nThird-party insurance\nCovers eligible legal liabilities arising from injury, death or property damage to third parties, subject\nto policy terms and applicable law.\nComprehensive insurance\nGenerally combines third-party liability protection with own-damage coverage.\nStandalone own-damage insurance\nCovers specified damage to the insured vehicle. It must be paired with valid third-party insurance to\nsatisfy applicable legal requirements.",
+    "source": "insurance.pdf",
+    "page": 6
+  },
+  {
+    "text": "7.3 Important terms\n• IDV: Insured Declared Value.\n• NCB: No Claim Bonus.\n• Own damage.\n• Third-party liability.\n• Deductible.\n• Cashless garage.\n• Add-on cover.\n• Policy renewal.\nFAQ\nQ: Is car insurance mandatory in India?\nA: Motor third-party insurance is mandatory for vehicles used in public places under Section 146 of\nthe Motor Vehicles Act, 1988.\nIntent: car_insurance_information\nPAGE 8 – CAR INSURANCE COVERAGE\n8.1 Common coverage under comprehensive policies\nSubject to policy terms:\n• Accidental vehicle damage.\n• Theft.\n• Fire.\n• Flood damage.\n• Storm and natural calamities.\n• Certain malicious acts.\n• Third-party liability.\n8.2 Third-party coverage\nThis protects against covered legal liabilities arising from third-party injury, death or property \ndamage.\n8.3 Own-damage coverage\nThis protects the insured vehicle against covered damage.\n8.4 Example\nA customer owns a car insured under a comprehensive policy.\nThe car is damaged in an accident. The customer reports the accident and follows the insurer's \nsurvey and repair process.",
+    "source": "insurance.pdf",
+    "page": 7
+  },
+  {
+    "text": "The insurer evaluates the claim according to the insured coverage, deductible, depreciation and \nexclusions.\nFAQ\nQ: Does third-party insurance cover damage to my own car?\nA: No. Third-party insurance does not generally cover damage to the insured vehicle.\nIntent: car_insurance_coverage\nPAGE 9 – IDV, NCB AND CAR INSURANCE \nPREMIUM\n9.1 Insured Declared Value\nIDV represents the insured vehicle's declared value for applicable own-damage coverage.\nIt is an important factor in calculating the premium and settling total-loss or theft claims.\n9.2 No Claim Bonus\nNCB is a renewal discount associated with claim-free experience under eligible own-damage \npolicies.\nIt generally applies to the own-damage premium, not the third-party premium.\n9.3 Factors affecting car insurance premiums\n• Vehicle make and model.\n• Vehicle age.\n• Registration location.\n• IDV.\n• Selected coverage.\n• Add-on benefits.\n• Claims history.\n• Applicable rating factors.\nFAQ\nQ: What happens to my NCB after a claim?\nA: Your NCB may be reduced or lost at renewal depending on the claim and applicable policy \nconditions.\nQ: Does changing my insurer automatically cancel NCB?\nA: No. Eligible NCB may generally be transferred when",
+    "source": "insurance.pdf",
+    "page": 8
+  },
+  {
+    "text": "may be reduced or lost at renewal depending on the claim and applicable policy \nconditions.\nQ: Does changing my insurer automatically cancel NCB?\nA: No. Eligible NCB may generally be transferred when changing insurers, subject to verification \nand requirements.\nIntent: car_insurance_premium",
+    "source": "insurance.pdf",
+    "page": 8
+  },
+  {
+    "text": "PAGE 10 – CAR INSURANCE ADD-ON \nCOVERS\n10.1 Common add-ons\nZero depreciation cover\nReduces or removes specified depreciation deductions on eligible parts, according to policy \nconditions.\nEngine protection\nProvides specified protection for eligible engine-related damage.\nRoadside assistance\nProvides assistance for certain roadside emergencies.\nReturn to invoice\nMay provide an eligible benefit in specified total-loss or theft situations.\nConsumables cover\nCovers specified consumable items where included.\nKey replacement\nProvides specified assistance for covered key loss or damage.\nFAQ\nQ: Is zero depreciation automatically included?\nA: No. It is generally an optional add-on subject to insurer availability and eligibility.\nQ: Does roadside assistance cover all repairs?\nA: No. It provides only the services specified in the selected cover.\nChatbot rule\nThe bot must check the actual policy schedule before confirming that an add-on is included.\nIntent: car_insurance_addons",
+    "source": "insurance.pdf",
+    "page": 9
+  },
+  {
+    "text": "PAGE 11 – CAR INSURANCE CLAIM \nPROCEDURE\n11.1 Accident claim procedure\n1. Ensure personal safety.\n2. Contact emergency services if required.\n3. Notify the insurer promptly.\n4. Register the claim.\n5. Obtain the claim reference number.\n6. Provide vehicle and incident details.\n7. Arrange inspection or survey as instructed.\n8. Obtain repair approval where required.\n9. Complete repairs.\n10.Settle the applicable deductible and non-covered costs.\n11.2 Documents\n• Policy number.\n• Registration certificate.\n• Driving licence.\n• Claim form.\n• Accident photographs.\n• Repair estimate.\n• FIR, where applicable.\n• Other supporting documents requested by the insurer.\n11.3 Cashless claims\nThe insured may use an eligible network garage. The insurer settles approved amounts directly with\nthe garage, subject to policy terms.\n11.4 Reimbursement claims\nThe customer pays eligible repair costs initially and submits the required documents for assessment \nand reimbursement.\nIntent: car_accident_claim\nPAGE 12 – CAR INSURANCE EXCLUSIONS\nAND FAQ\nCommon exclusions\nDepending on policy terms:",
+    "source": "insurance.pdf",
+    "page": 10
+  },
+  {
+    "text": "• Normal wear and tear.\n• Mechanical or electrical breakdown not covered by the policy.\n• Driving without a valid licence.\n• Driving under the influence of alcohol or prohibited substances.\n• Use outside permitted vehicle usage.\n• Consequential damage not covered.\n• Damage outside the policy period.\n• Intentional damage or fraudulent claims.\nFAQ\nQ: What happens if my car is stolen?\nA: Inform the police and insurer immediately. Obtain the FIR and submit the required theft-claim \ndocuments. Follow the insurer's investigation process.\nQ: Can I renew an expired policy?\nA: Yes, but coverage does not automatically operate during a period when the policy is not in force. \nInspection or other requirements may apply.\nQ: Can I transfer insurance when selling my car?\nA: Insurance transfer should be completed through the insurer's prescribed process, including \ntransfer of applicable policy and vehicle ownership details.\nIntents\n• car_insurance_renewal\n• car_insurance_theft_claim\n• car_insurance_transfer\n• car_insurance_exclusions\n• car_insurance_network_garage\nPAGE 13 – TWO-WHEELER INSURANCE\n13.1 Definition\nTwo-wheeler insurance provides specified financial protection for motorcycles and scoo",
+    "source": "insurance.pdf",
+    "page": 11
+  },
+  {
+    "text": "ransfer\n• car_insurance_exclusions\n• car_insurance_network_garage\nPAGE 13 – TWO-WHEELER INSURANCE\n13.1 Definition\nTwo-wheeler insurance provides specified financial protection for motorcycles and scooters.\n13.2 Types\n• Third-party bike insurance.\n• Comprehensive bike insurance.\n• Standalone own-damage bike insurance.\n13.3 Coverage\nDepending on policy:",
+    "source": "insurance.pdf",
+    "page": 11
+  },
+  {
+    "text": "• Third-party liability.\n• Accident-related damage.\n• Theft.\n• Fire.\n• Natural calamities.\n• Selected add-on benefits.\n13.4 Common add-ons\n• Zero depreciation.\n• Roadside assistance.\n• Engine protection.\n• Consumables cover.\n• Return to invoice, where available.\nFAQ\nQ: Is bike insurance mandatory?\nA: Third-party motor insurance is mandatory for use in public places.\nQ: Does bike insurance cover pillion riders?\nA: Coverage depends on the policy, personal accident provisions and applicable legal requirements. \nThe chatbot must verify the policy schedule.\nIntent: two_wheeler_insurance\nPAGE 14 – COMMERCIAL MOTOR \nINSURANCE\n14.1 Definition\nCommercial motor insurance covers eligible vehicles used for commercial activities.\n14.2 Vehicle categories\n• Goods-carrying vehicles.\n• Passenger-carrying vehicles.\n• Taxis.\n• Auto-rickshaws.\n• Buses.\n• Commercial trucks.\n• Special-purpose vehicles.\n14.3 Coverage\nDepending on the policy:",
+    "source": "insurance.pdf",
+    "page": 12
+  },
+  {
+    "text": "• Third-party liability.\n• Own-damage protection.\n• Theft.\n• Fire.\n• Natural calamities.\n• Selected passenger or driver-related benefits.\n14.4 Important considerations\n• Correct vehicle classification.\n• Permits.\n• Fitness certificates.\n• Registration.\n• Driver licence.\n• Permitted vehicle usage.\n• Geographical coverage.\n• Passenger and goods capacity.\nFAQ\nQ: Can I use private vehicle insurance for commercial purposes?\nA: Vehicle usage must comply with the policy. Using a private vehicle for an undeclared \ncommercial purpose may affect coverage.\nIntent: commercial_motor_insurance\nPAGE 15 – MOTOR INSURANCE CLAIMS \nAND EXCLUSIONS\n15.1 Accident claim process\n1. Ensure safety.\n2. Notify emergency services if needed.\n3. Report the incident to the police where required.\n4. Inform the insurer.\n5. Register the claim.\n6. Submit requested documentation.\n7. Cooperate with the surveyor.\n8. Follow repair or settlement instructions.\n15.2 Common exclusions\n• Unauthorised vehicle use.\n• Driving without a valid licence.\n• Intoxicated driving.\n• Racing or speed testing outside permitted coverage.",
+    "source": "insurance.pdf",
+    "page": 13
+  },
+  {
+    "text": "• Normal wear and tear.\n• Uncovered mechanical breakdown.\n• Fraudulent claims.\nFAQ\nQ: What if another vehicle damages my bike?\nA: Record the vehicle details, preserve evidence, report the incident and contact your insurer. Third-\nparty liability and own-damage claim routes depend on the circumstances and coverage.\nIntent: motor_insurance_claim\nPAGE 16 – HEALTH INSURANCE BASICS\n16.1 Definition\nHealth insurance provides financial coverage for eligible healthcare expenses as described in the \npolicy.\n16.2 Types\n• Individual health insurance.\n• Family floater.\n• Senior citizen health insurance.\n• Group health insurance.\n• Critical illness insurance.\n• Top-up insurance.\n• Super top-up insurance.\n16.3 Important terms\n• Sum insured.\n• Room rent limit.\n• Co-payment.\n• Deductible.\n• Waiting period.\n• Pre-existing disease.\n• Network hospital.\n• Cashless treatment.\n• Reimbursement.\n• Sub-limit.\nExample\nA family purchases a family floater policy with a sum insured of 10 lakh.₹\nThe insured family members share the available coverage according to the policy terms.",
+    "source": "insurance.pdf",
+    "page": 14
+  },
+  {
+    "text": "FAQ\nQ: What is a family floater policy?\nA: It is a policy that provides a shared sum insured for covered family members.\nIntent: health_insurance_information\nPAGE 17 – HEALTH INSURANCE \nCOVERAGE\n17.1 Common benefits\nSubject to policy conditions:\n• Hospitalisation expenses.\n• Pre-hospitalisation expenses.\n• Post-hospitalisation expenses.\n• Day-care procedures.\n• Eligible ambulance expenses.\n• Certain domiciliary treatments.\n• Eligible modern treatments.\n• Organ donor expenses, where covered.\n17.2 Cashless hospitalisation\nThe customer approaches a network hospital and requests cashless authorisation.\nThe hospital sends the required information to the insurer or its authorised service provider.\nApproved eligible expenses are settled according to the policy.\n17.3 Reimbursement\nThe customer pays the eligible medical expenses and submits the documents for assessment.\nFAQ\nQ: Does health insurance cover every hospital?\nA: Not necessarily. Cashless services depend on network arrangements and applicable \nauthorisation. Reimbursement may be available subject to policy conditions.\nIntent: health_insurance_coverage",
+    "source": "insurance.pdf",
+    "page": 15
+  },
+  {
+    "text": "PAGE 18 – HEALTH INSURANCE \nWAITING PERIODS AND EXCLUSIONS\n18.1 Waiting period\nA waiting period is the specified period during which certain benefits are not payable.\nPossible categories include:\n• Initial waiting period.\n• Specific disease or procedure waiting period.\n• Pre-existing disease waiting period.\nApplicable waiting periods must be checked in the policy and current regulations.\n18.2 Pre-existing disease\nA medical condition existing before the policy commencement, as defined by applicable regulations\nand policy terms.\n18.3 Common exclusions or limitations\nDepending on the policy:\n• Non-medical expenses.\n• Uncovered cosmetic procedures.\n• Uncovered experimental treatments.\n• Non-medically necessary treatment.\n• Certain excluded conditions.\n• Expenses exceeding contractual limits.\nFAQ\nQ: Will my existing diabetes be covered?\nA: It may be covered subject to underwriting, disclosures, applicable waiting periods and policy \nconditions. Do not assume immediate coverage.\nIntent: health_waiting_period\nPAGE 19 – HEALTH INSURANCE \nPREMIUMS AND RENEWALS\n19.1 Premium factors\n• Age.\n• Location.\n• Number of insured members.",
+    "source": "insurance.pdf",
+    "page": 16
+  },
+  {
+    "text": "• Sum insured.\n• Selected benefits.\n• Medical underwriting.\n• Policy structure.\n• Applicable rating factors.\n19.2 Renewal\nHealth insurance should generally be renewed before its expiry date to maintain continuity.\n19.3 Portability\nPortability allows eligible policyholders to move to another insurer while seeking applicable \ncontinuity benefits, subject to IRDAI rules and prescribed processes.\n19.4 Migration\nMigration refers to movement between eligible products within the same insurer, subject to \napplicable rules.\nFAQ\nQ: Can my health insurance premium increase?\nA: Premiums may change under applicable product pricing and regulatory requirements. Check the \ninsurer's renewal notice.\nQ: Can I increase my sum insured?\nA: You may request an increase, subject to insurer approval, underwriting and applicable policy \nterms.\nIntent: health_policy_renewal\nPAGE 20 – HEALTH INSURANCE CLAIMS\n20.1 Cashless claim process\n1. Visit a network hospital.\n2. Provide your health policy details.\n3. Submit the pre-authorisation request through the hospital.\n4. Insurer evaluates the request.\n5. Additional documents may be requested.\n6. Approved eligible expenses are settled as per policy terms.\n7. Custom",
+    "source": "insurance.pdf",
+    "page": 17
+  },
+  {
+    "text": "the pre-authorisation request through the hospital.\n4. Insurer evaluates the request.\n5. Additional documents may be requested.\n6. Approved eligible expenses are settled as per policy terms.\n7. Customer pays applicable non-covered amounts.\n20.2 Reimbursement claim process\n1. Inform the insurer according to policy requirements.\n2. Receive medical treatment.",
+    "source": "insurance.pdf",
+    "page": 17
+  },
+  {
+    "text": "3. Collect original bills and reports.\n4. Submit the claim form.\n5. Provide supporting documents.\n6. Respond to additional queries.\n7. Track the decision.\n20.3 Common documents\n• Health insurance card.\n• Policy details.\n• Discharge summary.\n• Hospital bills.\n• Prescriptions.\n• Investigation reports.\n• Payment receipts.\n• Bank details.\nFAQ\nQ: Can I get cashless treatment at any hospital?\nA: Cashless treatment is subject to the insurer's arrangements, hospital eligibility and claim \nauthorisation.\nIntent: health_insurance_claim\nPAGE 21 – HEALTH INSURANCE FAQ AND\nCUSTOMER SUPPORT\nQ1: What is co-payment?\nA: It is the specified percentage or share of eligible expenses payable by the insured.\nQ2: What is a deductible?\nA: It is the amount the insured must bear before the applicable insurance benefit responds.\nQ3: What is a no-claim bonus?\nA: It is an eligible renewal benefit that may increase coverage or provide another specified \nadvantage.\nQ4: What is a room rent limit?\nA: It is a contractual limit on eligible hospital room charges.\nQ5: What is a top-up policy?\nA: It provides additional coverage above a specified deductible.\nQ6: What is a super top-up policy?",
+    "source": "insurance.pdf",
+    "page": 18
+  },
+  {
+    "text": "A: It generally considers eligible cumulative expenses during the policy period after the specified \naggregate deductible is met.\nIntents\n• health_insurance_faq\n• health_cashless\n• health_reimbursement\n• health_premium\n• health_portability\n• health_network_hospital\n• health_claim_status\n• health_policy_exclusions\nPAGE 22 – TRAVEL INSURANCE BASICS\n22.1 Definition\nTravel insurance provides specified financial protection against covered risks during a journey.\n22.2 Types\n• Domestic travel insurance.\n• International travel insurance.\n• Single-trip insurance.\n• Multi-trip insurance.\n• Student travel insurance.\n• Senior citizen travel insurance.\n• Business travel insurance.\n22.3 Common benefits\n• Emergency medical expenses.\n• Medical evacuation, where covered.\n• Repatriation, where covered.\n• Trip cancellation.\n• Trip interruption.\n• Checked baggage loss.\n• Baggage delay.\n• Passport loss assistance.\n• Travel delay.\n• Personal liability, where included.\nFAQ\nQ: Is travel insurance compulsory?",
+    "source": "insurance.pdf",
+    "page": 19
+  },
+  {
+    "text": "A: Requirements vary by destination, visa category and travel circumstances. Some destinations or \nvisa categories require proof of insurance.\nIntent: travel_insurance_information\nPAGE 23 – INTERNATIONAL TRAVEL \nINSURANCE\n23.1 International coverage\nInternational travel insurance can provide protection for eligible events occurring outside India.\n23.2 Important benefits\n• Overseas emergency hospitalisation.\n• Emergency medical assistance.\n• Medical evacuation.\n• Repatriation of remains, where covered.\n• Trip cancellation.\n• Baggage-related losses.\n• Travel document assistance.\n23.3 Important exclusions\n• Undisclosed pre-existing conditions.\n• Certain high-risk activities.\n• Unauthorised travel against official restrictions.\n• Uncovered medical treatment.\n• Alcohol-related incidents where excluded.\n• Losses caused by intentional or fraudulent conduct.\nFAQ\nQ: Does travel insurance cover emergency hospitalisation abroad?\nA: Many international travel policies include eligible emergency medical benefits. Coverage limits, \nexclusions and notification requirements apply.\nQ: Does it cover adventure sports?\nA: Only if the selected policy includes the activity or applicable add-on.\nIntent: i",
+    "source": "insurance.pdf",
+    "page": 20
+  },
+  {
+    "text": "ical benefits. Coverage limits, \nexclusions and notification requirements apply.\nQ: Does it cover adventure sports?\nA: Only if the selected policy includes the activity or applicable add-on.\nIntent: international_travel_insurance",
+    "source": "insurance.pdf",
+    "page": 20
+  },
+  {
+    "text": "PAGE 24 – TRAVEL INSURANCE CLAIMS\n24.1 Medical claim\n1. Contact the insurer's emergency assistance service.\n2. Explain the medical emergency.\n3. Obtain treatment.\n4. Follow assistance instructions.\n5. Preserve medical records.\n6. Submit bills and supporting documentation.\n7. Track the claim.\n24.2 Baggage claim\n1. Report the loss to the airline or relevant carrier.\n2. Obtain a Property Irregularity Report where applicable.\n3. Inform the travel insurer.\n4. Submit travel documents and baggage evidence.\n5. Provide proof of ownership or value where requested.\n24.3 Trip cancellation claim\n• Notify the insurer promptly.\n• Obtain cancellation evidence.\n• Submit booking confirmations.\n• Provide receipts.\n• Provide supporting evidence of the covered cancellation reason.\nFAQ\nQ: What if my luggage is delayed?\nA: Notify the carrier and insurer. Eligible expenses may be reimbursed according to the policy's \nbaggage-delay benefit and documentation requirements.\nIntent: travel_insurance_claim\nPAGE 25 – DOMESTIC AND STUDENT \nTRAVEL INSURANCE\n25.1 Domestic travel insurance\nMay provide eligible coverage for:\n• Medical emergencies.\n• Journey cancellation.\n• Travel delays.",
+    "source": "insurance.pdf",
+    "page": 21
+  },
+  {
+    "text": "• Baggage-related losses.\n• Personal accident benefits.\n25.2 Student travel insurance\nMay include:\n• Emergency medical expenses.\n• Medical evacuation.\n• Study interruption benefits.\n• Sponsor protection, where covered.\n• Personal accident.\n• Baggage benefits.\n• Personal liability.\n25.3 Important considerations\nStudents should check:\n• Destination country.\n• University requirements.\n• Policy duration.\n• Medical coverage limits.\n• Deductibles.\n• Pre-existing conditions.\n• Eligible sports and activities.\n• Visa-related insurance requirements.\nFAQ\nQ: Can students purchase travel insurance for an entire academic year?\nA: Many insurers offer longer-duration student plans. Availability and maximum duration depend \non the insurer and product.\nIntent: student_travel_insurance\nPAGE 26 – INSURANCE GRIEVANCE \nREDRESSAL IN INDIA\n26.1 First step: Contact the insurer\nCustomers should contact the insurer's customer service or Grievance Redressal Officer (GRO).\n26.2 Second step: IRDAI Bima Bharosa\nIf the customer is dissatisfied with the response or does not receive a satisfactory resolution, they \ncan approach IRDAI through Bima Bharosa.",
+    "source": "insurance.pdf",
+    "page": 22
+  },
+  {
+    "text": "Official portal:\nhttps://bimabharosa.irdai.gov.in/\nIRDAI grievance helpline:\n• 155255\n• 1800 4254 732\nEmail: complaints@irdai.gov.in\n26.3 Insurance Ombudsman\nEligible policyholders can approach the Insurance Ombudsman under the applicable rules and \njurisdictional requirements.\n26.4 Documents for complaints\n• Policy number.\n• Claim reference.\n• Complaint reference.\n• Insurer correspondence.\n• Relevant supporting documents.\n• Explanation of the issue.\nChatbot intent\ninsurance_grievance\nBot response\n\"You can first raise a written complaint with your insurer's Grievance Redressal Officer. If the issue \nremains unresolved, you may approach IRDAI through Bima Bharosa or use another applicable \ngrievance redressal mechanism.\"\nPAGE 27 – GENERAL INSURANCE FAQ \nDATASET\nCustomer question Expected chatbot answer\nWhat is a premium? The amount payable for insurance coverage.\nWhat is a policy \nnumber? A unique reference identifying an insurance policy.\nWhat is a claim? A request for benefits under an insurance contract.\nWhat is an exclusion? A condition or expense not covered by the policy.\nCan I cancel my \npolicy? Cancellation is subject to applicable regulations and policy terms.\nWhat is a ded",
+    "source": "insurance.pdf",
+    "page": 23
+  },
+  {
+    "text": "n insurance contract.\nWhat is an exclusion? A condition or expense not covered by the policy.\nCan I cancel my \npolicy? Cancellation is subject to applicable regulations and policy terms.\nWhat is a deductible? An amount payable by the insured before applicable benefits respond.\nWhat is a nominee? A person designated to receive applicable policy proceeds.",
+    "source": "insurance.pdf",
+    "page": 23
+  },
+  {
+    "text": "Customer question Expected chatbot answer\nWhat is a policy \nrenewal? Continuation of coverage through a new policy period.\nHow do I check claim \nstatus? Contact the insurer with your claim reference number.\nWhat is a network \nhospital? A hospital associated with an insurer's cashless service arrangement.\nWhat is cashless \ninsurance?\nEligible expenses are settled directly with the service provider, subject to \nauthorisation and policy conditions.\nCan a claim be \nrejected? Yes, if it is not payable under the contract or applicable law.\nPAGE 28 – CHATBOT INTENT \nCLASSIFICATION DATASET\nThe chatbot should identify user intent before generating an answer.\nIntent ID Example customer query\nlife_info Explain life insurance.\nterm_plan What is term insurance?\nlife_claim How do I claim life insurance?\nlife_premium How much is my life premium?\nlife_nominee How do I change my nominee?\ncar_info What is comprehensive car insurance?\ncar_claim My car met with an accident.\ncar_renewal How can I renew car insurance?\ncar_idv What is IDV?\nbike_info Do I need bike insurance?\nmotor_claim How do I claim after a bike accident?\ncommercial_motor What is commercial vehicle insurance?\nhealth_info Explain health",
+    "source": "insurance.pdf",
+    "page": 24
+  },
+  {
+    "text": "insurance?\ncar_idv What is IDV?\nbike_info Do I need bike insurance?\nmotor_claim How do I claim after a bike accident?\ncommercial_motor What is commercial vehicle insurance?\nhealth_info Explain health insurance.\nhealth_cashless How can I get cashless treatment?\nhealth_claim How do I submit hospital bills?\nhealth_waiting What is a waiting period?\nhealth_portability Can I change my health insurer?\ntravel_info What does travel insurance cover?\ntravel_medical What if I get sick abroad?\ntravel_baggage What if my baggage is lost?\ngrievance How can I complain about an insurer?\nhuman_agent I want to speak with a person.\nIntent classification rule\nThe chatbot should identify:",
+    "source": "insurance.pdf",
+    "page": 24
+  },
+  {
+    "text": "1. Insurance category.\n2. Customer intent.\n3. Policy or claim reference, if available.\n4. Urgency.\n5. Required next action.\nPAGE 29 – SAMPLE CHATBOT \nCONVERSATIONS\nConversation 1: Life insurance\nCustomer: I want to purchase life insurance.\nBot: Certainly. Life insurance can help protect your family's financial future. Are you interested in \nterm insurance, savings-oriented life insurance or another type of policy?\nCustomer: Term insurance.\nBot: Term insurance provides life protection for a specified period. The suitable coverage depends \non your financial responsibilities, existing protection and affordability.\nIntent: term_insurance_details\nConversation 2: Car insurance\nCustomer: My car insurance expires next week.\nBot: I can help you understand the renewal process. Please check your policy expiry date, vehicle \nregistration number and current insurer. Renew before expiry to avoid a coverage gap.\nIntent: car_insurance_renewal\nConversation 3: Health insurance\nCustomer: My mother needs hospitalisation. Can I get cashless treatment?\nBot: Please check whether the hospital is in your insurer's network. Ask the hospital insurance desk \nto submit a pre-authorisation request. Approval dep",
+    "source": "insurance.pdf",
+    "page": 25
+  },
+  {
+    "text": "hospitalisation. Can I get cashless treatment?\nBot: Please check whether the hospital is in your insurer's network. Ask the hospital insurance desk \nto submit a pre-authorisation request. Approval depends on your policy benefits and claim \nassessment.\nIntent: health_cashless\nConversation 4: Travel insurance\nCustomer: My baggage is missing at the airport.\nBot: Please report the missing baggage to the airline immediately and obtain a written report. Then \ncontact your travel insurer and submit the required documents.\nIntent: travel_baggage",
+    "source": "insurance.pdf",
+    "page": 25
+  },
+  {
+    "text": "Conversation 5: Human escalation\nCustomer: My insurance claim has been rejected. I want to talk to someone.\nBot: I understand. I can help you identify the grievance process. Please contact your insurer's \nGrievance Redressal Officer and request the written reason for rejection. I can also guide you \nthrough the IRDAI complaint process.\nIntent: human_agent\nPAGE 30 – CHATBOT SYSTEM RULES, \nTRAINING AND SAFETY\n30.1 Chatbot behaviour\nThe chatbot should:\n1. Respond politely and professionally.\n2. Identify the insurance category.\n3. Ask for missing information when necessary.\n4. Provide clear explanations.\n5. Never invent policy benefits.\n6. Never guarantee claim approval.\n7. Distinguish general information from policy-specific information.\n8. Protect customer information.\n9. Escalate complex or disputed cases.\n10.Provide official complaint channels.\n30.2 Data collection rules\nThe chatbot may request information necessary for the service, such as:\n• Insurance category.\n• Policy number.\n• Claim reference number.\n• Vehicle registration details.\n• Policy expiry date.\n• Hospitalisation or travel details.\nIt must not request passwords, OTPs, card PINs or unnecessary sensitive information.\nCus",
+    "source": "insurance.pdf",
+    "page": 26
+  },
+  {
+    "text": "im reference number.\n• Vehicle registration details.\n• Policy expiry date.\n• Hospitalisation or travel details.\nIt must not request passwords, OTPs, card PINs or unnecessary sensitive information.\nCustomer documents must be handled through secure, authorised channels.\n30.3 Escalation scenarios\nEscalate when:\n• A claim has been rejected.",
+    "source": "insurance.pdf",
+    "page": 26
+  },
+  {
+    "text": "• A customer alleges fraud or mis-selling.\n• A customer reports an urgent medical emergency.\n• A customer disputes a settlement amount.\n• A legal interpretation is required.\n• A policy-specific underwriting decision is needed.\n• The chatbot cannot verify the requested information.\n30.4 Recommended RAG metadata\nEach knowledge-base record should contain:\n• document_id\n• page_number\n• insurance_category\n• topic\n• intent\n• question\n• answer\n• keywords\n• source\n• last_reviewed\n• jurisdiction\n• version\n30.5 Recommended system prompt\n\"You are an Indian insurance customer-support assistant. You answer questions about life, car, \nmotor, health and travel insurance.\nProvide accurate, simple and professional answers based on the approved knowledge base.\nNever invent insurance coverage, premiums, claim decisions, waiting periods or exclusions.\nWhen a question depends on a particular policy, request the relevant policy information and explain \nthat the policy wording takes precedence.\nDo not provide guaranteed claim approvals or make unsupported legal, medical or financial \npromises.\nFor unresolved complaints, explain the insurer's grievance process and the IRDAI Bima Bharosa \nmechanism.\nProtec",
+    "source": "insurance.pdf",
+    "page": 27
+  },
+  {
+    "text": "e guaranteed claim approvals or make unsupported legal, medical or financial \npromises.\nFor unresolved complaints, explain the insurer's grievance process and the IRDAI Bima Bharosa \nmechanism.\nProtect customer privacy and escalate complex or urgent matters to a qualified human \nrepresentative.\"\n30.6 Reference sources for ongoing maintenance\n1. Insurance Regulatory and Development Authority of India (IRDAI): https://irdai.gov.in/\n2. IRDAI Bima Bharosa: https://bimabharosa.irdai.gov.in/\n3. India Code – Motor Vehicles Act: https://www.indiacode.nic.in/",
+    "source": "insurance.pdf",
+    "page": 27
+  },
+  {
+    "text": "4. Insurance Ombudsman: https://cioins.co.in/\nFINAL DATASET NOTE\nThis document is an educational chatbot knowledge base, not an insurance policy or a substitute for \ninsurer-approved product documentation.\nBefore production deployment, verify all policy-specific terms, regulatory amendments, product \nexclusions, claims procedures and service timelines against current official sources and the relevant \ninsurer's approved documents.\nEND OF 30-PAGE INSURANCE CHATBOT KNOWLEDGE BASE",
+    "source": "insurance.pdf",
+    "page": 28
+  }
+]
